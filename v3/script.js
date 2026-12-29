@@ -9,17 +9,48 @@
   nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   window.addEventListener('pageshow', () => setMenu(false));
   window.matchMedia('(min-width: 1101px)').addEventListener('change', e => { if(e.matches) setMenu(false); });
-  const signup = document.querySelector('[data-signup-form]');
-  signup?.addEventListener('submit', e => {
-    e.preventDefault();
-    if(!signup.reportValidity()) return;
-    const status = signup.querySelector('.form-status');
-    status.hidden = false;
-    status.textContent = 'Preview complete. In the live signup, a confirmation would appear here. Your details have not been saved or sent, and you have not joined a mailing list.';
-    status.focus();
+  document.addEventListener('focusin', e => {
+    if (!e.target.closest('.header-inner') && nav.classList.contains('open')) setMenu(false);
   });
+  const stages = [...document.querySelectorAll('.process-index a, .reading-index a')];
+  if (stages.length) {
+    const sections = stages.map(a => document.querySelector(a.hash));
+    let pending = false;
+    function update() {
+      pending = false;
+      const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
+      const current = bottom ? stages.length - 1 : Math.max(0, sections.findLastIndex(s => s.getBoundingClientRect().top <= Math.max(145, innerHeight * .32)));
+      stages.forEach((a, i) => {
+        if (i === current) a.setAttribute('aria-current', 'location');
+        else a.removeAttribute('aria-current');
+      });
+    }
+    function schedule() {
+      if (!pending) requestAnimationFrame(update);
+      pending = true;
+    }
+    addEventListener('scroll', schedule, {passive:true});
+    addEventListener('resize', schedule);
+    addEventListener('load', schedule);
+    schedule();
+  }
   const inquiry = document.querySelector('[data-inquiry-form]');
   let draft = '';
+  if (inquiry) {
+    const topics = new Map([
+      ['capital','Capital partnership'], ['owner','A business transition'],
+      ['internships','Internships or training'], ['accelerator','ECA Accelerator'],
+      ['target','Evaluating an acquisition target']
+    ]);
+    const initial = topics.get(new URLSearchParams(location.search).get('topic'));
+    if (initial) inquiry.elements.role.value = initial;
+    inquiry.addEventListener('input', () => {
+      inquiry.querySelector('.draft-actions').hidden = true;
+      inquiry.querySelector('.form-status').hidden = true;
+      inquiry.querySelector('[data-open-mail]').removeAttribute('href');
+      inquiry.querySelector('.email-draft').value = draft = '';
+    });
+  }
   inquiry?.addEventListener('submit', e => {
     e.preventDefault();
     if(!inquiry.reportValidity()) return;
@@ -30,8 +61,9 @@
     inquiry.querySelector('.email-draft').value = draft;
     const status = inquiry.querySelector('.form-status');
     status.hidden = false;
-    status.textContent = 'Your email draft is ready. Review and send it in your email app. If no app opens, copy the text below. Nothing has been sent by this website.';
-    window.location.href = url;
+    status.textContent = 'Review your draft below. Nothing has been sent.';
+    inquiry.querySelector('[data-open-mail]').href = url;
+    inquiry.querySelector('.email-draft').focus();
   });
   document.querySelector('[data-copy-inquiry]')?.addEventListener('click', async () => {
     const status = inquiry.querySelector('.form-status');
