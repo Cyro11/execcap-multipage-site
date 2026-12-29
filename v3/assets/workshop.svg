@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 495" fill="#fbfdff" stroke="#103f6b" stroke-width="1.45" stroke-linejoin="round">
+<title>Workshop and loading yard, axonometric study</title>
+<defs>
+<pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#a3c6dc" stroke="none"/><path d="M0 0V4" stroke-width=".8"/></pattern>
+<pattern id="roof" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)"><path d="M0 0H9" stroke="#729ab9" stroke-width=".85"/></pattern>
+<g id="bay">
+<path d="M0 0v-129l86 36V36Z"/>
+<path d="M0-129l214-90 86 36-214 90Z"/><path d="M0-129l214-90 86 36-214 90Z" fill="url(#roof)"/>
+<path fill="#396b94" d="M0-129l214-90v38L0-91Z"/>
+<path stroke="#d8eaf3" d="M5 -127v30M17 -132.05v30M29 -137.1v30M41 -142.15v30M53 -147.2v30M65 -152.25v30M77 -157.3v30M89 -162.35v30M101 -167.4v30M113 -172.45v30M125 -177.5v30M137 -182.55v30M149 -187.6v30M161 -192.64999999999998v30M173 -197.7v30M185 -202.75v30M197 -207.8v30M209 -212.85v30M0-110l214-90"/>
+<g transform="matrix(1 .42 0 1 0 0)">
+<path d="M0-92H86M0-89H86M0-6H86"/>
+<rect x="13" y="-72" width="60" height="33" fill="#5481a6"/>
+<path stroke="white" stroke-width="1" d="M13-56H73M25-72v33m12 0v-33m12 0v33m12 0v-33"/>
+<path d="M10-38H76M5-88V0M80-88V0"/>
+</g></g>
+<g id="tree"><path d="M0 0l-47-5 14-6 36 8" fill="#9ab9d3" stroke="none"/>
+<path d="M0-18Q-22-14-17-33Q-29-42-15-58Q-18-71-9-72Q-4-95 7-78Q17-76 16-57Q26-50 19-41Q26-21 0-18" fill="#c4dfef"/>
+<path d="M0 0v-58m0 32-10-14m10 3 10-13m-10 4-5-8" fill="none"/></g>
+<g id="dock"><rect width="49" height="60" fill="#1e507c"/><path stroke="#a3c6dc" d="M4 3h41M4 7h41M4 11h41M4 15h41M4 19h41M4 23h41M4 27h41M4 31h41M4 35h41M4 39h41M4 43h41"/><path d="M-3 60V-4h55v64h-4V0H1v60Z"/></g>
+<g id="truck">
+<path fill="#85abc7" stroke="none" d="M0 0l-83-5-60-25 65-20Z"/>
+<path fill="#d9e9f4" d="M0-6l-74-31v-49l74 31Z"/>
+<path d="M-74-86l40-17 74 31-40 17Z"/>
+<path fill="url(#shade)" d="M0-6v-49l40-17v49Z"/>
+<path d="M0-42l39-16 17 7 9 20v18L27 3 0-8Z"/>
+<path fill="#28567d" d="M4-39l12 5 6 15-18-7Zm16 5 35-14 7 15-35 15Z"/>
+<path d="M26-15v17m3-10 33-14m-33 19 33-14M-73-44l73 31"/>
+<g fill="#103f6b"><ellipse cx="-56" cy="-28" rx="6" ry="9"/><ellipse cx="12" cy="-2" rx="6" ry="9"/></g>
+<circle cx="-56" cy="-28" r="3"/><circle cx="12" cy="-2" r="3"/></g>
+</defs>
+<path d="M17 250 361 105 682 240 338 385ZM45 302 373 440 667 316M95 360l240 101 292-123" stroke="#83acc9" stroke-width="1" fill="none"/>
+<path d="M21 249 337 382 655 249 359 124Z" fill="#e2eff6" stroke="none"/>
+<path d="M45 248 312 360 513 275 202 189Z" fill="#b4cfe1" stroke="none"/>
+<use href="#tree" x="89" y="208"/><use href="#tree" x="126" y="192"/><use href="#tree" x="594" y="207"/>
+<g transform="translate(145 251)">
+<use href="#bay"/><use href="#bay" x="86" y="36"/><use href="#bay" x="172" y="72"/>
+<g transform="matrix(1 -.42 0 1 258 108)">
+<rect y="-129" width="214" height="36" fill="#a9cce5"/><rect y="-93" width="214" height="93" fill="url(#shade)"/>
+<path d="M0-94H214v5H0Z"/>
+<use href="#dock" x="17" y="-60"/><use href="#dock" x="82" y="-60"/><use href="#dock" x="147" y="-60"/>
+</g></g>
+<g transform="translate(78 269)">
+<path d="M0 0v-69l180 76v69Z"/><path d="M0-69l86-36 180 76-86 36Z"/>
+<path d="M6-69l80-33 173 73-79 33Z" fill="#e2eff6"/>
+<path d="M180 7l86-36v69l-86 36Z" fill="url(#shade)"/>
+<path d="M0-62l180 76 86-36" fill="none"/>
+<g transform="matrix(1 .42 0 1 0 0)">
+<rect x="10" y="-48" width="160" height="29" fill="#28567d"/>
+<path stroke="white" d="M20-48v29M30-48v29M40-48v29M50-48v29M60-48v29M70-48v29M80-48v29M90-48v29M100-48v29M110-48v29M120-48v29M130-48v29M140-48v29M150-48v29M160-48v29M10-36H170"/>
+<path d="M70 0v-49h40V0Z" fill="#527ea0"/><path d="M90 0v-49M70-36h40M86-22v8m8 0v-8" stroke="white"/></g>
+<path d="M64-26l51 22-19 8-51-22Z"/><path d="M45-18v4l51 22V4m0 4 19-8v-4" fill="#8ab4d0"/>
+</g>
+<path d="M320 412l264-111M347 446l265-111" stroke="#83acc9" stroke-dasharray="13 10"/>
+<use href="#truck" x="553" y="350"/>
+<use href="#tree" x="69" y="288"/><use href="#tree" x="213" y="352"/><use href="#tree" x="251" y="367"/><use href="#tree" x="618" y="274"/><use href="#tree" x="654" y="258"/>
+
+</svg>

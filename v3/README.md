@@ -1,9 +1,7 @@
-# ExecCap Advisors / Refined Edition 3
+# ExecCap Advisors
 
-Updated in place at /v3/ following the owner's request for a simple, elegant, polished website. Earlier editions remain at the repository root and /v2/. The previous Edition 3 is retained in Git history at commit 8be7d30cc7c0813e5d4263c560cb49b1fd88c4c3.
+The current site lives in /v3/. Serve the repository root so the shared logo resolves. Earlier versions remain at / and /v2/.
 
-The design uses restrained photography, editorial layouts, the original ExecCap colors/type, and gentle scroll reveals. The former diagrams, interactive lenses, and cross-page transitions have been removed. See DESIGN_SYSTEM.md and ASSET_CREDITS.md.
+The pages are static. Keep the header, footer and shared stylesheet version consistent across all 14 HTML files. The contact form creates a local draft, with a user-initiated mailto link and copy fallback. There is no mailing list or server submission. Role-specific links use the topic query parameter. Direct email and phone links remain available without scripts.
 
-The shared footer uses a pale blue woven texture, a compact contact area, grouped navigation, and the official LinkedIn logo. Its smaller heading and tighter spacing keep the closing area concise on desktop and phones. Diagonal link arrows have been removed throughout. Four firm capabilities meet at a central diamond on larger screens and stack on phones. Insights uses image-led field notes, with matching article headers. A linked learning feature fills the empty area beside the internship signup preview. Photography also gives the main client and process pages a consistent visual anchor.
-
-Internship signup remains a clearly labeled preview without saving or sending information. Contact prepares an email draft for visitors to review and send. Forms are disabled if JavaScript is unavailable, with a direct email fallback.
+Before release, confirm program dates, employee participation language, leadership titles and the inquiry recipient. Recheck the mobile menu with Escape, the process links, and the contact flow after any changes. See DESIGN_SYSTEM.md and ASSET_CREDITS.md.
